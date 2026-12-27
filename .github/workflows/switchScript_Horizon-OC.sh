@@ -392,6 +392,7 @@ cat > ./config/ultrahand/config.ini << ENDOFFILE
 [ultrahand]
 default_lang=zh-cn
 key_combo=L+DDOWN
+inline_packages=true
 hide_hidden=true
 ENDOFFILE
 if [ $? -ne 0 ]; then

@@ -464,6 +464,7 @@ cat > ./config/ultrahand/config.ini << ENDOFFILE
 [ultrahand]
 default_lang=zh-cn
 key_combo=L+DDOWN
+inline_packages=true
 ENDOFFILE
 if [ $? -ne 0 ]; then
     echo "Writing config.ini in ./config/ultrahand \033[31m❌\033[0m"
