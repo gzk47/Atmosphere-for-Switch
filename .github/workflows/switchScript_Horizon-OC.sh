@@ -169,7 +169,7 @@ fetch_api; get_version
 
 # ==================================================================
 APP_NAME="DBI"
-REPO="gzk47/DBI" MATCH_KEY="DBI" END_KEY="nro"
+REPO="gzk47/DBIPatcher" MATCH_KEY="zhcn" END_KEY="nro"
 # ==================================================================
 fetch_api; get_version
 # download_file; check_result; move_to_switch_dir
