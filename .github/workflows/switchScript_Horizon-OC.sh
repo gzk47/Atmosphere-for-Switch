@@ -373,7 +373,7 @@ ENDOFFILE
 
 # ==================================================================
 APP_NAME="Ultrahand-Overlay"
-REPO="ppkantorski/Ultrahand-Overlay" MATCH_KEY="sdout" END_KEY="zip"
+REPO="gzk47/Ultrahand-Overlay" MATCH_KEY="sdout" END_KEY="zip"
 # ==================================================================
 fetch_api; get_version
 # download_file; check_result; unzip_and_clean
